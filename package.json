@@ -1,0 +1,24 @@
+{
+  "name": "jwt-architecture-hardening-demo",
+  "version": "1.0.0",
+  "description": "JWT verification demo showing vulnerable and secure implementations",
+  "main": "secure.js",
+  "scripts": {
+    "start": "node secure.js",
+    "vulnerable": "node vulnerable.js",
+    "secure": "node secure.js",
+    "demo:check": "sh ./demo-check.sh",
+    "demo:fail": "sh ./demo-fail.sh"
+  },
+  "keywords": [
+    "jwt",
+    "security",
+    "express",
+    "jsonwebtoken"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
